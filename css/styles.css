@@ -1,0 +1,58 @@
+/* FONTES */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Cinzel+Decorative:wght@400;700&display=swap');
+
+/* VARIAVEIS */
+:root {
+    --cor-fonte: #C9B896;
+    --cor-fundo: #13100ee3;
+    --cor-borda-fundo: #6B5A3F;
+    --cor-fundo-botao: #3A1C10;
+    --cor-borda-botao: #EF9F27;
+    --cor-fonte-botao: #F5EADB;
+    --cor-verde: #7BC98A;
+    --cor-vermelho: #E28080;
+    --fonte-cinzel: 'Cinzel';
+    --fonte-cinzel-decorative: 'Cinzel Decorative';
+}
+
+/* ESTILOS PADRÕES */
+h1,
+h2,
+h3,
+p {
+    color: var(--cor-fonte);
+}
+
+h1,
+h2,
+h3 {
+    font-family: var(--fonte-cinzel-decorative);
+    font-weight: bold;
+}
+
+p, a {
+    font-family: var(--fonte-cinzel-decorative);
+}
+
+body {
+    background: url(/img/background-castle-wall.png);
+    background-position: center;
+    background-size: auto;
+}
+
+.botao{
+    background-color: var(--cor-fundo-botao);
+    border: 1px solid #EF9F27;
+    padding: .8em 3em;
+    border-radius: 4px;
+    color: var(--cor-fonte-botao);
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    transition: .5s;
+    display: inline-block;
+}
+
+.botao:hover{
+    background-color: #280E03;
+}
