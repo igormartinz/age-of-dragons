@@ -31,13 +31,18 @@ h3 {
 }
 
 p, a {
-    font-family: var(--fonte-cinzel-decorative);
+    font-family: var(--fonte-cinzel);
 }
 
 body {
     background: url(/img/background-castle-wall.png);
     background-position: center;
     background-size: auto;
+    min-height: 100vh;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .botao{
@@ -55,4 +60,42 @@ body {
 
 .botao:hover{
     background-color: #280E03;
+}
+
+/* HISTORICO */
+.history {
+    margin: 2.5em auto;
+    background-color: var(--cor-fundo);
+    padding: 2em 1em;
+    border: 1px solid var(--cor-borda-fundo);
+    border-radius: 10px;
+    max-width: 28em;
+}
+
+.history article{
+    width: 12em;
+}
+
+.history h2 {
+    font-size: clamp(20px, 3vw, 24px);
+    font-weight: 400;
+    margin-bottom: 1.5em;
+}
+
+.history h3{
+    font-size: 16px;
+    font-weight: 400;
+    font-family: var(--fonte-cinzel);
+}
+
+.history p {
+    margin: 0;
+}
+
+#tax-victory, #victory{
+    color: var(--cor-verde);
+}
+
+#defeat{
+    color: var(--cor-vermelho);
 }

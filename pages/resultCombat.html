@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="/img/favicon.png" type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="/css/styles.css">
+    <link rel="stylesheet" href="/css/resultCombat.css">
+    <title>Age of Dragons</title>
+</head>
+
+<body>
+
+    <main class="container text-center">
+        <h1>Vitória!</h1>
+        <p>O fogo se apaga nas entranhas do dragão. A batalha é sua.</p>
+
+        <section class="history">
+            <h2>Histórico de batalhas</h2>
+            <div class="d-flex flex-column gap-4">
+                <div class="d-flex justify-content-between aling-items-center">
+                    <article>
+                        <h3>Total de batalhas</h3>
+                        <p id="battle-total">4</p>
+                    </article>
+                    <article>
+                        <h3>Taxa de vitória</h3>
+                        <p id="tax-victory">50%</p>
+                    </article>
+                </div>
+                <div class="d-flex justify-content-between aling-items-center">
+                    <article>
+                        <h3>Vitórias</h3>
+                        <p id="victory">2</p>
+                    </article>
+                    <article>
+                        <h3>Derrotas</h3>
+                        <p id="defeat">2</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="battle-log">
+            <h2>log completo da batalha</h2>
+            <p class="text-player"><span class="timestamp">[17:23:52]</span> Guerreiro usou Ice Storm e causou 22 de dano!</p>
+            <p class="text-monster"><span class="timestamp">[17:23:53]</span> Adult Black Dragon atacou e causou 9 de dano!</p>
+            <p><span class="timestamp">[17:23:56]</span> Guerreiro atacou e ERROU!</p>
+            <p class="text-monster"><span class="timestamp">[17:23:57]</span> Adult Black Dragon atacou e causou 6 de dano!</p>
+            <p class="text-player"><span class="timestamp">[17:24:03]</span> Guerreiro atacou e causou 13 de dano!</p>
+            <p><span class="timestamp">[17:24:04]</span> Adult Black Dragon atacou e ERROU!</p>
+        </section>
+
+        <div class="d-flex flex-column gap-3 flex-md-row justify-content-center mb-4">
+            <a href="/pages/combat.html" class="botao">Reiniciar Batalha</a>
+            <a href="/pages/preCombat.html" class="botao">Trocar Monstro</a>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

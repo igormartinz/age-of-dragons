@@ -1,0 +1,68 @@
+main h1 {
+    font-size: clamp(48px, 7vw, 68px);
+    color: var(--cor-verde);
+    margin-top: 1em;
+}
+
+main p {
+    font-size: clamp(16px, 2vw, 24px);
+    padding: 0 1.5em;
+    margin: 0;
+}
+
+.botao{
+    display: block;
+}
+
+.history{
+    margin: 1em auto;
+}
+
+/* LOG DA BATALHA */
+.battle-log{
+    background-color: var(--cor-fundo);
+    padding: .5em;
+    border: 1px solid var(--cor-borda-fundo);
+    border-radius: 10px;
+    max-width: 55em;
+    text-align: left;
+    height: 15em;
+    overflow-y: auto;
+    margin: 1em auto;
+}
+
+.battle-log h2{
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.battle-log p{
+    padding: 0;
+}
+
+.timestamp{
+    color: var(--cor-fonte);
+}
+
+.text-player{
+    color: var(--cor-verde);
+}
+
+.text-monster{
+    color: var(--cor-vermelho);
+}
+
+/* SCROLL */
+.battle-log::-webkit-scrollbar{
+    width: 10px;
+}
+
+.battle-log::-webkit-scrollbar-track{
+    background: var(--cor-fundo);
+    border-radius: 10px;
+}
+
+.battle-log::-webkit-scrollbar-thumb{
+    background: var(--cor-fonte);
+    border-radius: 10px;
+}
